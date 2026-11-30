@@ -3,7 +3,7 @@ export default function Home() {
   return (
     <div className="flex flex-col flex-1 items-center justify-center bg-gray-50 font-sans dark:bg-gray-950">
       <main className="flex flex-1 flex-col items-center justify-between py-32 px-16 bg-white dark:bg-gray-950 sm:items-start">
-        <div className="flex flex-col rounded-lg bg-gray-900 backdrop-blur-sm items-center gap-6 text-center sm:items-start sm:text-left p-6">
+        <div className="flex flex-col rounded-lg bg-gray-900 backdrop-blur-sm items-center gap-6 text-center sm:items-start sm:text-left p-6 mb-2">
           <h1 className="max-w-xs text-3xl leading-10 tracking-tight text-black dark:text-zinc-50">
             To get started, edit the{" "}
             <span className="rounded bg-black/6 px-1.5 py-0.5 font-black text-[0.9em] dark:bg-white/8">
@@ -31,8 +31,10 @@ export default function Home() {
             center.
           </p>
         </div>
-        <div className="flex flex-col rounded-lg bg-gray-900 backdrop-blur-sm items-center gap-6 text-center sm:items-start sm:text-left p-6">
+        <div className="flex flex-col rounded-lg bg-gray-900 backdrop-blur-sm items-center gap-6 text-center sm:items-start sm:text-left p-6 mb-2">
           <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400"><span className="text-xs text-black dark:text-zinc-50">Nov 9, 2026 - TonyP</span><br />Added Metric (headings) and Libre Franklin (body) fonts to project.</p>
+          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400"><span className="text-xs text-black dark:text-zinc-50">Nov 23, 2026 - TonyP</span><br />Connected FundraiseUp and HubSpot Embeds</p>
+          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400"><span className="text-xs text-black dark:text-zinc-50">Nov 30, 2026 - TonyP</span><br />Connected to HubDB (logo + league name)</p>
           <p className="max-w-md text-lg leading-8 text-gray-800 dark:text-teal-600">Make sure to fetch changes from git!</p>
         </div>
         <div className="flex flex-col gap-4 text-base">
