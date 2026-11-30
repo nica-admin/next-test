@@ -11,7 +11,12 @@ const navItems = [
   { name: "Contact", href: "/contact" },
 ];
 
-export default function Header() {
+type HeaderProps = {
+  leagueName?: string;
+  leagueLogoUrl?: string;
+};
+
+export default function Header({ leagueName, leagueLogoUrl }: HeaderProps) {
   const [isOpen, setIsOpen] = useState(false);
   const pathname = usePathname();
 
@@ -21,9 +26,9 @@ export default function Header() {
         {/* Brand Logo */}
         <Link href="/" className="flex items-center">
           <img
-            className="h-auto w-30 dark:invert"
-            src="/nica-text-wht.svg"
-            alt="NICA Wordmark"
+            className="h-auto w-30"
+            src={leagueLogoUrl ?? "/nica-text-wht.svg"}
+            alt={leagueName ? `${leagueName} NICA` : "League logo"}
             width={100}
             height={20}
           />

@@ -1,13 +1,20 @@
 // components/Footer.tsx
-import React from "react";
 import Script from "next/script";
+import { getLeagueRow } from "@/lib/hubdb";
 
 const CURRENT_YEAR = new Date().getFullYear();
 
-const Footer: React.FC = () => {
+export default async function Footer() {
   const portalId = "45405801";
   const embedId = "218449909854";
   const elementId = "hs-embed-218449909854-1ql4bs";
+
+  // Fetch league row from HubDB
+  const row = await getLeagueRow();
+  const values = row?.values ?? {};
+
+  // Adjust "name" key if your HubDB internal column name differs
+  const leagueName = (values.name as string | undefined) ?? "Test";
 
   return (
     <footer className="w-full bg-gray-100 px-6">
@@ -47,7 +54,9 @@ const Footer: React.FC = () => {
       <section className="w-full bg-gray-100 border-t border-gray-200">
         <div className="max-w-5xl mx-auto px-4 py-4 flex flex-col gap-2 text-xs text-gray-500 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            Test Interscholastic Cycling League<br />&copy; {CURRENT_YEAR}. All rights reserved.
+            {leagueName} Interscholastic Cycling League
+            <br />
+            &copy; {CURRENT_YEAR}. All rights reserved.
           </p>
           <div className="flex flex-wrap items-center gap-4">
             <a href="/privacy" className="hover:text-gray-700 underline">
@@ -61,6 +70,4 @@ const Footer: React.FC = () => {
       </section>
     </footer>
   );
-};
-
-export default Footer;
+}

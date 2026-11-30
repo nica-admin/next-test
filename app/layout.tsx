@@ -3,7 +3,7 @@ import localFont from "next/font/local";
 import { Libre_Franklin, DM_Mono } from "next/font/google";
 import "./globals.css";
 
-import Header from "@/components/Header";
+import HeaderWithLeague from "@/components/HeaderWithLeague";
 import Footer from "@/components/Footer";
 import FundraiseUpScript from '@/components/FundraiseUpScript';
 import HubSpotScript from '@/components/HubSpotScript';
@@ -54,7 +54,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${metric.variable} ${libreFranklin.variable} ${dmMono.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
-      <Header />
+      <HeaderWithLeague />
       {children}
       <Footer />
       <FundraiseUpScript />
