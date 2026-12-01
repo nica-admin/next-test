@@ -16,7 +16,7 @@ type HeaderProps = {
   leagueLogoUrl?: string;
 };
 
-export default function Header({ leagueName, leagueLogoUrl }: HeaderProps) {
+export default function Header({ leagueName, leagueLogoUrl, leagueDonationUrl }: HeaderProps) {
   const [isOpen, setIsOpen] = useState(false);
   const pathname = usePathname();
 
@@ -27,7 +27,7 @@ export default function Header({ leagueName, leagueLogoUrl }: HeaderProps) {
         <Link href="/" className="flex items-center">
           <img
             className="h-auto w-30"
-            src={leagueLogoUrl ?? "/nica-text-wht.svg"}
+            src={leagueLogoUrl ?? "/nica-text-blk.svg"}
             alt={leagueName ? `${leagueName} NICA` : "League logo"}
             width={100}
             height={20}
@@ -52,7 +52,7 @@ export default function Header({ leagueName, leagueLogoUrl }: HeaderProps) {
               </Link>
             );
           })}
-          <Link href="https://giving.nationalmtb.org/-/XTAHYZEN?fundraiseupLivemode=no" className="rounded-lg bg-teal-600 px-4 py-2 text-sm font-medium text-white hover:bg-teal-700 transition-colors">
+          <Link href={leagueDonationUrl} className="rounded-lg bg-teal-600 px-4 py-2 text-sm font-medium text-white hover:bg-teal-700 transition-colors">
             Donate
           </Link>
         </nav>
