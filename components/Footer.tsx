@@ -59,11 +59,8 @@ export default async function Footer() {
             &copy; {CURRENT_YEAR}. All rights reserved.
           </p>
           <div className="flex flex-wrap items-center gap-4">
-            <a href="/privacy" className="hover:text-gray-700 underline">
+            <a href="/privacy-policy" className="hover:text-gray-700 underline">
               Privacy Policy
-            </a>
-            <a href="/terms" className="hover:text-gray-700 underline">
-              Terms of Use
             </a>
           </div>
         </div>
