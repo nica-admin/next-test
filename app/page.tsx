@@ -35,6 +35,7 @@ export default function Home() {
           <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400"><span className="text-xs text-black dark:text-zinc-50">Nov 9, 2026 - TonyP</span><br />Added Metric (headings) and Libre Franklin (body) fonts to project.</p>
           <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400"><span className="text-xs text-black dark:text-zinc-50">Nov 23, 2026 - TonyP</span><br />Connected FundraiseUp and HubSpot Embeds</p>
           <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400"><span className="text-xs text-black dark:text-zinc-50">Nov 30, 2026 - TonyP</span><br />Connected to HubDB (logo + league name + donate button URL)</p>
+          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400"><span className="text-xs text-black dark:text-zinc-50">Dec 2, 2026 - TonyP</span><br />Added Privacy Policy page w/ HS Embed</p>
           <p className="max-w-md text-lg leading-8 text-gray-800 dark:text-teal-600">Make sure to fetch changes from git!</p>
         </div>
         <div className="flex flex-col gap-4 text-base">
